@@ -22,7 +22,7 @@
   },
   "homepage": "https://github.com/TACC/Core-CMS",
   "devDependencies": {
-    "@tacc/core-styles": "git+https://github.com/TACC/Core-Styles.git#1387ead42f19b3aba1b5b277ad2fb68494e5e363",
+    "@tacc/core-styles": "git+https://github.com/wesleyboar/Core-Styles.git#fd3bc4add9c063ef5e4dc4f406874e2eab0e00e7",
     "postcss-cli": "^12.0.0"
   },
   "devEngines": {
